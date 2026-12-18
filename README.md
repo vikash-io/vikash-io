@@ -1,6 +1,6 @@
 ![Vikash — Full-stack developer](./banner.svg)
 
-I’m Vikash. I build full-stack web apps with React, Next.js and Node.js. I especially enjoy designing interactive interfaces, from incident timelines to animated product demos.
+👾 I’m Vikash. I build full-stack web apps with React, Next.js and Node.js. I especially enjoy designing interactive interfaces, from incident timelines to animated product demos.
 
 ### Selected projects
 
