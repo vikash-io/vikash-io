@@ -1,6 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
 <title>Vikash — Full-stack developer</title>
 <desc>A purple pixel alien types at a laptop and says it works on my machine.</desc>
+<style>
+@keyframes blink {0%,42%,47%,86%,91%,100%{transform:scaleY(1)}44%,45%,88%,89%{transform:scaleY(.10)}}
+@keyframes tap {0%,14%,31%,45%,65%,79%,100%{transform:translateY(0)}7%,24%,38%,72%{transform:translateY(7px)}}
+@keyframes cursor {50%{opacity:0}}
+@keyframes twinkle {0%,100%{opacity:.42}50%{opacity:1}}
+@keyframes bob {0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion: no-preference) {
+.eyes{transform-origin:762px 188px;animation:blink 6.8s infinite}
+.paw{animation:tap 1.8s ease-in-out infinite}
+.right{animation-delay:-.16s}
+.cursor{animation:cursor 1.15s steps(1,end) infinite}
+.stars{animation:twinkle 2.9s ease-in-out infinite}
+.dots{animation:twinkle 3.6s -1.5s ease-in-out infinite}
+.bubble{animation:bob 4s ease-in-out infinite}
+}
+</style>
 <defs>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#383458"/></pattern>
 <radialGradient id="glow"><stop stop-color="#492d79"/><stop offset="1" stop-color="#100f20"/></radialGradient>
@@ -13,19 +29,25 @@
 <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="bold">
 <text x="500" y="26" text-anchor="middle" font-size="17" fill="#bbb4d6">vikash-io ~/dev</text>
 <text x="49" y="90" font-size="25" fill="#c4a0ff"><tspan fill="#60f5ce">$ </tspan>whoami</text>
-<text x="43" y="184" font-size="101" letter-spacing="-5" fill="#fbfaff">Vikash<tspan fill="#62f7cc">_</tspan></text>
+<text x="43" y="184" font-size="101" letter-spacing="-5" fill="#fbfaff">Vikash<tspan class="cursor" fill="#62f7cc">_</tspan></text>
 <text x="50" y="229" font-size="26" fill="#62f7cc">Full-stack developer</text>
-<path fill="#f5efff" d="M545 62h326v9h9v40h-9v8h-75v17h-10v-8h-10v-9H545v-8h-9V71h9Z"/>
-<text x="708" y="98" text-anchor="middle" font-size="22" fill="#25143d">works on my machine.</text>
+<g class="bubble"><path fill="#f5efff" d="M545 62h326v9h9v40h-9v8h-75v17h-10v-8h-10v-9H545v-8h-9V71h9Z"/>
+<text x="708" y="98" text-anchor="middle" font-size="22" fill="#25143d">works on my machine.</text></g>
 </g>
 <path fill="#c093ff" d="M702 134h14v12h15v10h64v-10h15v-12h14v15h-13v12h15v13h15v17h13v28h-15v-14h-13v24H699v-24h-13v14h-15v-28h13v-17h15v-13h15v-12h-12Z"/>
 <path fill="#9263de" d="M699 215h127v17H699zM684 191h15v14h-15zM826 191h15v14h-15z"/>
-<path fill="#fff" d="M715 174h29v25h-29zM781 168h28v31h-28z"/>
-<path fill="#1c1534" d="M731 186h13v13h-13zM781 176h13v13h-13zM750 197h25v12h-25z"/>
+<g class="eyes"><path fill="#fff" d="M715 174h29v25h-29zM781 168h28v31h-28z"/>
+<path fill="#1c1534" d="M731 186h13v13h-13zM781 176h13v13h-13z"/></g><path fill="#1c1534" d="M750 197h25v12h-25z"/>
 <path fill="#ff729b" d="M758 203h12v11h-12zM702 200h12v6h-12zM810 200h12v6h-12z"/>
-<path fill="#52edcb" d="M644 185h93l17 50h41v8H658Z"/>
+<path fill="#343059" d="M711 234h100v9H711z"/>
+<path stroke="#a7ffed" stroke-width="3" stroke-dasharray="8 4" d="M723 235h85"/>
+<g stroke="#522d87" stroke-width="3" fill="#dfbeff">
+<path class="paw" d="M730 228v-9h6v-4h14v5h5v8z"/>
+<path class="paw right" d="M773 228v-9h6v-4h14v5h5v8z"/>
+</g>
+<g transform="translate(-33 6)"><path fill="#52edcb" d="M644 185h93l17 50h93v8H658Z"/>
 <path fill="#252441" d="M650 190h83l14 45h-84Z"/>
 <path fill="none" stroke="#63f7d5" stroke-width="4" d="M683 205l10 7-6 7m11 0h13"/>
-<path fill="#ffcd75" d="M903 141h6v10h10v6h-10v10h-6v-10h-10v-6h10zM556 189h5v7h7v5h-7v7h-5v-7h-7v-5h7z"/>
-<path fill="#b892ff" d="M602 150h8v8h-8zM933 94h8v8h-8zM888 214h8v8h-8z"/>
+</g><path class="stars" fill="#ffcd75" d="M903 141h6v10h10v6h-10v10h-6v-10h-10v-6h10zM556 189h5v7h7v5h-7v7h-5v-7h-7v-5h7z"/>
+<path class="dots" fill="#b892ff" d="M602 150h8v8h-8zM933 94h8v8h-8zM888 214h8v8h-8z"/>
 </svg>
