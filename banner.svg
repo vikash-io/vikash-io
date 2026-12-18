@@ -1,14 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
 <title>Vikash — Full-stack developer</title>
-<defs><linearGradient id="sky" x2="1" y2="0.35"><stop stop-color="#0c142e"/><stop offset=".55" stop-color="#202558"/><stop offset="1" stop-color="#8852a2"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffeb9c"/><stop offset="1" stop-color="#ff6882"/></linearGradient><clipPath id="frame"><rect width="1000" height="230" rx="18"/></clipPath></defs>
-<g clip-path="url(#frame)"><rect width="1000" height="230" fill="url(#sky)"/>
-<path fill="#d2e8ff" d="M415 8h1v2h-1zM486 21h2v2h-2zM557 60h3v2h-3zM628 125h1v2h-1zM699 69h2v2h-2zM770 39h3v2h-3zM841 35h1v2h-1zM912 57h2v2h-2zM983 105h3v2h-3zM472 32h1v2h-1zM543 132h2v2h-2zM614 111h3v2h-3zM685 116h1v2h-1zM756 147h2v2h-2zM827 57h3v2h-3zM898 140h1v2h-1zM969 102h2v2h-2zM458 90h3v2h-3zM529 104h1v2h-1zM600 144h2v2h-2zM671 63h3v2h-3zM742 8h1v2h-1zM813 126h2v2h-2zM884 123h3v2h-3zM955 146h1v2h-1zM444 48h2v2h-2zM515 123h3v2h-3zM586 77h1v2h-1zM657 57h2v2h-2zM728 63h3v2h-3zM799 95h1v2h-1zM870 153h2v2h-2zM941 90h3v2h-3zM430 53h1v2h-1zM501 42h2v2h-2zM572 57h3v2h-3zM643 98h1v2h-1zM714 18h2v2h-2zM785 111h3v2h-3zM856 83h1v2h-1zM927 81h2v2h-2zM416 105h3v2h-3zM487 8h1v2h-1zM558 84h2v2h-2zM629 39h3v2h-3zM700 20h1v2h-1z"/>
-<path stroke="#fff" stroke-width="2" d="M591 49h14m-7-7v14M918 58h10m-5-5v10M693 93h8m-4-4v8"/>
-<circle cx="795" cy="126" r="98" fill="#ff9999" opacity=".12"/><circle cx="795" cy="126" r="77" fill="url(#sun)"/>
-<path stroke="#654278" d="M716 112h158m-158 10h158m-158 12h158m-158 14h158" stroke-width="4"/>
-<path fill="#403980" d="M400 230L610 112 670 151 733 123 827 177 942 91 1000 119V230Z"/>
-<path fill="#26275d" d="M440 230L576 163 632 184 705 150 807 199 931 132 1000 162V230Z"/>
-<path fill="#101733" d="M370 230L545 200 638 220 736 194 800 209 926 162 1000 150V230Z"/>
-<path fill="#101733" d="M510 214h-19l13-26h-8l14-24 14 24h-8l13 26ZM537 214h-19l13-26h-8l14-38 14 38h-8l13 26ZM567 214h-19l13-26h-8l14-52 14 52h-8l13 26ZM595 214h-19l13-26h-8l14-24 14 24h-8l13 26ZM887 187h-19l13-26h-8l14-38 14 38h-8l13 26ZM914 181h-19l13-26h-8l14-52 14 52h-8l13 26ZM947 175h-19l13-26h-8l14-24 14 24h-8l13 26ZM976 169h-19l13-26h-8l14-38 14 38h-8l13 26ZM996 163h-19l13-26h-8l14-52 14 52h-8l13 26Z"/>
-<text x="52" y="120" font-family="Arial, sans-serif" font-weight="700" font-size="94" letter-spacing="-4" fill="#fff">Vikash<tspan fill="#78f3da">.</tspan></text>
-<text x="57" y="172" font-family="monospace" font-size="23" letter-spacing="3" fill="#9df4e4">FULL-STACK DEVELOPER</text></g></svg>
+<desc>A purple pixel alien types at a laptop and says it works on my machine.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#383458"/></pattern>
+<radialGradient id="glow"><stop stop-color="#492d79"/><stop offset="1" stop-color="#100f20"/></radialGradient>
+</defs>
+<rect width="1000" height="270" rx="18" fill="#100f20"/>
+<ellipse cx="766" cy="149" rx="232" ry="120" fill="url(#glow)"/>
+<rect x="8" y="42" width="984" height="215" fill="url(#grid)"/>
+<path stroke="#353049" stroke-width="2" d="M0 40H1000"/>
+<circle cx="25" cy="20" r="6" fill="#ff7292"/><circle cx="46" cy="20" r="6" fill="#ffd477"/><circle cx="67" cy="20" r="6" fill="#58f5c8"/>
+<g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="bold">
+<text x="500" y="26" text-anchor="middle" font-size="17" fill="#bbb4d6">vikash-io ~/dev</text>
+<text x="49" y="90" font-size="25" fill="#c4a0ff"><tspan fill="#60f5ce">$ </tspan>whoami</text>
+<text x="43" y="184" font-size="101" letter-spacing="-5" fill="#fbfaff">Vikash<tspan fill="#62f7cc">_</tspan></text>
+<text x="50" y="229" font-size="26" fill="#62f7cc">Full-stack developer</text>
+<path fill="#f5efff" d="M545 62h326v9h9v40h-9v8h-75v17h-10v-8h-10v-9H545v-8h-9V71h9Z"/>
+<text x="708" y="98" text-anchor="middle" font-size="22" fill="#25143d">works on my machine.</text>
+</g>
+<path fill="#c093ff" d="M702 134h14v12h15v10h64v-10h15v-12h14v15h-13v12h15v13h15v17h13v28h-15v-14h-13v24H699v-24h-13v14h-15v-28h13v-17h15v-13h15v-12h-12Z"/>
+<path fill="#9263de" d="M699 215h127v17H699zM684 191h15v14h-15zM826 191h15v14h-15z"/>
+<path fill="#fff" d="M715 174h29v25h-29zM781 168h28v31h-28z"/>
+<path fill="#1c1534" d="M731 186h13v13h-13zM781 176h13v13h-13zM750 197h25v12h-25z"/>
+<path fill="#ff729b" d="M758 203h12v11h-12zM702 200h12v6h-12zM810 200h12v6h-12z"/>
+<path fill="#52edcb" d="M644 185h93l17 50h41v8H658Z"/>
+<path fill="#252441" d="M650 190h83l14 45h-84Z"/>
+<path fill="none" stroke="#63f7d5" stroke-width="4" d="M683 205l10 7-6 7m11 0h13"/>
+<path fill="#ffcd75" d="M903 141h6v10h10v6h-10v10h-6v-10h-10v-6h10zM556 189h5v7h7v5h-7v7h-5v-7h-7v-5h7z"/>
+<path fill="#b892ff" d="M602 150h8v8h-8zM933 94h8v8h-8zM888 214h8v8h-8z"/>
+</svg>
