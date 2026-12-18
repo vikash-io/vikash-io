@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230">
+<title>Vikash — Code meets hardware</title>
+<defs><linearGradient id="sky" x2="1" y2="0.35"><stop stop-color="#0c142e"/><stop offset=".55" stop-color="#202558"/><stop offset="1" stop-color="#8852a2"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffeb9c"/><stop offset="1" stop-color="#ff6882"/></linearGradient><clipPath id="frame"><rect width="1000" height="230" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1000" height="230" fill="url(#sky)"/>
+<path fill="#d2e8ff" d="M415 8h1v2h-1zM486 21h2v2h-2zM557 60h3v2h-3zM628 125h1v2h-1zM699 69h2v2h-2zM770 39h3v2h-3zM841 35h1v2h-1zM912 57h2v2h-2zM983 105h3v2h-3zM472 32h1v2h-1zM543 132h2v2h-2zM614 111h3v2h-3zM685 116h1v2h-1zM756 147h2v2h-2zM827 57h3v2h-3zM898 140h1v2h-1zM969 102h2v2h-2zM458 90h3v2h-3zM529 104h1v2h-1zM600 144h2v2h-2zM671 63h3v2h-3zM742 8h1v2h-1zM813 126h2v2h-2zM884 123h3v2h-3zM955 146h1v2h-1zM444 48h2v2h-2zM515 123h3v2h-3zM586 77h1v2h-1zM657 57h2v2h-2zM728 63h3v2h-3zM799 95h1v2h-1zM870 153h2v2h-2zM941 90h3v2h-3zM430 53h1v2h-1zM501 42h2v2h-2zM572 57h3v2h-3zM643 98h1v2h-1zM714 18h2v2h-2zM785 111h3v2h-3zM856 83h1v2h-1zM927 81h2v2h-2zM416 105h3v2h-3zM487 8h1v2h-1zM558 84h2v2h-2zM629 39h3v2h-3zM700 20h1v2h-1z"/>
+<path stroke="#fff" stroke-width="2" d="M591 49h14m-7-7v14M918 58h10m-5-5v10M693 93h8m-4-4v8"/>
+<circle cx="795" cy="126" r="98" fill="#ff9999" opacity=".12"/><circle cx="795" cy="126" r="77" fill="url(#sun)"/>
+<path stroke="#654278" d="M716 112h158m-158 10h158m-158 12h158m-158 14h158" stroke-width="4"/>
+<path fill="#403980" d="M400 230L610 112 670 151 733 123 827 177 942 91 1000 119V230Z"/>
+<path fill="#26275d" d="M440 230L576 163 632 184 705 150 807 199 931 132 1000 162V230Z"/>
+<path fill="#101733" d="M370 230L545 200 638 220 736 194 800 209 926 162 1000 150V230Z"/>
+<path fill="#101733" d="M510 214h-19l13-26h-8l14-24 14 24h-8l13 26ZM537 214h-19l13-26h-8l14-38 14 38h-8l13 26ZM567 214h-19l13-26h-8l14-52 14 52h-8l13 26ZM595 214h-19l13-26h-8l14-24 14 24h-8l13 26ZM887 187h-19l13-26h-8l14-38 14 38h-8l13 26ZM914 181h-19l13-26h-8l14-52 14 52h-8l13 26ZM947 175h-19l13-26h-8l14-24 14 24h-8l13 26ZM976 169h-19l13-26h-8l14-38 14 38h-8l13 26ZM996 163h-19l13-26h-8l14-52 14 52h-8l13 26Z"/>
+<text x="52" y="120" font-family="Arial, sans-serif" font-weight="700" font-size="94" letter-spacing="-4" fill="#fff">Vikash<tspan fill="#78f3da">.</tspan></text>
+<text x="57" y="172" font-family="monospace" font-size="23" letter-spacing="3" fill="#9df4e4">CODE MEETS HARDWARE</text></g></svg>
