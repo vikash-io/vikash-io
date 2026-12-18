@@ -1,14 +1,14 @@
-![Vikash — Code meets hardware](./banner.svg)
+![Vikash — Full-stack developer](./banner.svg)
 
-I’m Vikash. I like building interfaces you can play with, whether that means moving your ankle or trying out a gadget in a browser.
+I’m Vikash. I build full-stack web apps with React, Next.js and Node.js. I especially enjoy designing interactive interfaces, from incident timelines to animated product demos.
 
 ### Selected projects
-
-⚽ **[KickBack](https://github.com/vikash-io/Kickback)**  ·  `ESP32` `Python`  
-An ankle sensor sends motion data wirelessly, turning rehab exercises into football drills.
 
 🚦 **[IncidentDesk](https://github.com/vikash-io/incident-desk1)**  ·  `React` `Node.js` `MongoDB`  
 When production breaks, teams can see who’s handling it, what’s been tried, and how it was fixed.
 
-🕹️ **[Bloop](https://github.com/vikash-io/itzu)**  ·  `Next.js` `TypeScript` `Framer Motion`  
-An interactive showroom where you can try a companion device’s expressions, music controls, and photo display.
+🕹️ **[Itzu](https://github.com/vikash-io/itzu)**  ·  `Next.js` `TypeScript` `Framer Motion`  
+An interactive showroom where you can explore animated expressions, music controls, and photo slideshows in the browser.
+
+⚽ **[KickBack](https://github.com/vikash-io/Kickback)**  ·  `Python` `PySide6`  
+A desktop game that turns ankle exercises into football drills.
